@@ -1,0 +1,22 @@
+{
+    "name": "bullmq",
+    "version": "1.0.0",
+    "main": "index.js",
+    "license": "MIT",
+    "scripts": {
+        "build": "tsc && tsc-alias",
+        "start": "node dist/main.js",
+        "dev:api": "ts-node-dev -r tsconfig-paths/register --files ./src/api.ts",
+        "dev:worker": "ts-node-dev -r tsconfig-paths/register --files ./src/workers.ts"
+    },
+    "dependencies": {
+        "bullmq": "^5.60.0",
+        "express": "^5.1.0"
+    },
+    "devDependencies": {
+        "@types/express": "^5.0.3",
+        "ts-node": "^10.9.2",
+        "ts-node-dev": "^2.0.0",
+        "typescript": "^5.9.3"
+    }
+}
